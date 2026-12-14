@@ -166,4 +166,4 @@ app.get('/profile', requireLogin, (req, res) => {
   `));
 });
 
-app.listen(3000, () => console.log('ເປີດ http://localhost:3000'));
+module.exports = app;

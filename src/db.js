@@ -1,7 +1,7 @@
 const Database = require('better-sqlite3');
 
 // ເປີດຖານຂໍ້ມູນ (ຖ້າຍັງບໍ່ມີໄຟລ໌ ຈະສ້າງໃຫ້ອັດຕະໂນມັດ)
-const db = new Database('users.db');
+const db = new Database(process.env.DB_PATH || 'users.db');
 
 // ສ້າງຕາຕະລາງເກັບຂໍ້ມູນຜູ້ໃຊ້
 db.exec(`
